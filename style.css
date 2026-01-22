@@ -1,0 +1,86 @@
+body{
+  font-family: Arial;
+  background: hsl(0, 14%, 95%);
+}
+
+.tracker{
+  width: 400px;
+  background: white;
+  padding: 20px;
+  margin: 50px auto;
+  border-radius: 10px;
+}
+
+input, select, button{
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+button{
+  background: rgb(21, 174, 21);
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+/* list */
+ul{
+  list-style: none;
+  padding: 0;
+}
+
+/* list item layout */
+li{
+  background: #eee;
+  margin-top: 8px;
+  padding: 8px 10px;
+  border-radius: 6px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* left text */
+li .text{
+  font-size: 14px;
+}
+
+/* right buttons container */
+.actions{
+  display: flex;
+  gap: 6px;
+}
+
+/* small buttons */
+.edit-btn,
+.del-btn{
+  width: auto;
+  padding: 4px 6px;
+  font-size: 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  border: none;
+}
+
+/* edit button */
+.edit-btn{
+  background: #ffd966;
+  color: #000;
+}
+
+/* delete button */
+.del-btn{
+  background: #ff4d4d;
+  color: white;
+}
+
+/* hover effects */
+.edit-btn:hover{
+  background: #ffcc00;
+}
+
+.del-btn:hover{
+  background: #e60000;
+}
