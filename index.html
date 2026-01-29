@@ -1,53 +1,23 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Monthly Tracker</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz App</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="quiz-box">
+    <h2 id="question">Question text</h2>
 
-<div class="tracker">
-  <h2>Monthly Expense Tracker</h2>
-
-  <!-- INPUTS -->
-  <input type="text" id="person" placeholder="Person Name (Abhinav, Rahul)">
-  <input type="text" id="title" placeholder="Title (Salary, Food)">
-  <input type="number" id="amount" placeholder="Amount">
-  <input type="date" id="date">
-
-  <select id="type">
-    <option value="credit">Credit</option>
-    <option value="expense">Expense</option>
-  </select>
-
-  <button onclick="addRecord()">Add Record</button>
-  <button onclick="exportExcel()">Export to Excel</button>
-
-  <hr>
-
-  <!-- FILTER & SEARCH -->
-  <input type="month" id="monthFilter" onchange="render()">
-  <input type="text" id="search" placeholder="Search by title/person..." onkeyup="render()">
-
-  <!-- TOTALS (NO BALANCE) -->
-  <h3>Total Credit: ₹<span id="income">0</span></h3>
-  <h3>Total Expense: ₹<span id="expense">0</span></h3>
-
-  <!-- HISTORY -->
-  <h3>Credit History</h3>
-  <ul id="creditHistory"></ul>
-
-  <h3>Expense History</h3>
-  <ul id="expenseHistory"></ul>
-
-  <!-- CHARTS -->
-  <h3>Credit Chart</h3>
-  <div class="bar income" id="incomeBar"></div>
-
-  <h3>Expense Chart</h3>
-  <div class="bar expense" id="expenseBar"></div>
-</div>
-
-<script src="script.js"></script>
+    <div class="options">
+      <button onclick="checkAnswer(0)" id="opt0"></button>
+      <button onclick="checkAnswer(1)" id="opt1"></button>
+      <button onclick="checkAnswer(2)" id="opt2"></button>
+      <button onclick="checkAnswer(3)" id="opt3"></button>
+    </div>
+    <p id="count"></p>
+  </div>
+  <script src="script.js"></script>
 </body>
 </html>
